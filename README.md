@@ -7,7 +7,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Data Science](https://img.shields.io/badge/Data-Science-FF9F00?style=for-the-badge&logo=jupyter&logoColor=white)
 
-[![GitHub Stars](https://img.shields.io/github/stars/MuhammadQasim111/CustomerBehaviourAnalytiics?style=social)](https://github.com/MuhammadQasim111/CustomerBehaviourAnalytiics)
+[![GitHub Stars](https://img.shields.io/github/stars/MuhammadQasim111/CustomerBehaviourAnalytics?style=social)](https://github.com/MuhammadQasim111/CustomerBehaviourAnalytics)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-qasim-a99057265)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MuhammadQasim111)
 
@@ -72,8 +72,8 @@ pip install pandas
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/MuhammadQasim111/CustomerBehaviourAnalytiics.git
-   cd CustomerBehaviourAnalytiics
+   git clone https://github.com/MuhammadQasim111/CustomerBehaviourAnalytics.git
+   cd CustomerBehaviourAnalytics
    ```
 
 2. **Run Analysis Modules**
@@ -214,8 +214,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **⭐ Star this repository if you found it helpful!**
 
-![Visitor Count](https://visitor-badge.glitch.me/badge?page_id=MuhammadQasim111.CustomerBehaviourAnalytiics)
-![Last Commit](https://img.shields.io/github/last-commit/MuhammadQasim111/CustomerBehaviourAnalytiics?style=flat-square)
+![Visitor Count](https://visitor-badge.glitch.me/badge?page_id=MuhammadQasim111.CustomerBehaviourAnalytics)
+![Last Commit](https://img.shields.io/github/last-commit/MuhammadQasim111/CustomerBehaviourAnalytics?style=flat-square)
 
 </div>
 
@@ -224,7 +224,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ### 📞 Contact & Support
 
 - 💼 **Professional Inquiries**: [LinkedIn](https://www.linkedin.com/in/muhammad-qasim-a99057265)
-- 🐛 **Bug Reports**: [GitHub Issues](https://github.com/MuhammadQasim111/CustomerBehaviourAnalytiics/issues)
-- 💡 **Feature Requests**: [GitHub Discussions](https://github.com/MuhammadQasim111/CustomerBehaviourAnalytiics/discussions)
+- 🐛 **Bug Reports**: [GitHub Issues](https://github.com/MuhammadQasim111/CustomerBehaviourAnalytics/issues)
+- 💡 **Feature Requests**: [GitHub Discussions](https://github.com/MuhammadQasim111/CustomerBehaviourAnalytics/discussions)
 
 *Built with ❤️ for data-driven business growth*
