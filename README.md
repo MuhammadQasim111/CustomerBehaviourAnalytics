@@ -1,1 +1,1 @@
-# CustomerBehaviourAnalytiics
+# CustomerBehaviourAnalytics
